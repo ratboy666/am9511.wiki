@@ -26,4 +26,4 @@ and that will need to be added.
 
 Also, PASCAL MT+ supports the AM9511.
 
-To get in contact with me -- my email address is fred(underscore)weigel(at)hotmail(dot)com
+To get in contact with me -- my email address is fred_weigel@hotmail.com
