@@ -26,4 +26,7 @@ and that will need to be added.
 
 Also, PASCAL MT+ supports the AM9511.
 
+As of June 26, 2021, all functions are tested with the exception of MUUD (multiply double upper). Now to implement the enhanced
+functions (SQRT, etc.). This will be over the next little while.
+
 To get in contact with me -- my email address is fred_weigel@hotmail.com
