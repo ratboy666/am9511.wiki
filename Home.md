@@ -8,7 +8,7 @@ Welcome to the am9511 wiki!
 
   July 11, multiple chip support
 
-  July 14, SMUL SMUU DMUL DMUU correction to match chip results. Some testing added for this. (thanks Wayne Hortensius!) More testing for DMUL DMUU needed.
+  July 14, SMUL SMUU DMUL DMUU correction to match chip results. Some testing added for this. (thanks Wayne Hortensius!) More testing for DMUL DMUU needed. Add same tests as for SMUL/SMUU
 
 This is the first project in which I am exposing my development process, and using github for version control. The reason for this is
 that I lost my Thinkpad T440 on June 11, 2021, to a SSD failure. I then restored my work to my backup laptop, and continued. I decided
