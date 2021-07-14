@@ -1,11 +1,10 @@
 Welcome to the am9511 wiki!
 
-June 26, 2021, all functions are tested with the exception of MUUD (multiply double upper).
-June 27, am9511 is feature complete. June 27, 2021 am9511 is feature complete. Integrated into zxcc, and working with MBASIC.
-July 7, integrate with RunCPM
-July 11, multiple chip support
-July 14, SMUL SMUU DMUL DMUU correction to match chip results. Some testing added for this. (thanks Wayne Hortensius!)
-    More testing for DMUL DMUU needed.
+  June 26, 2021, all functions are tested with the exception of MUUD (multiply double upper).
+  June 27, am9511 is feature complete. June 27, 2021 am9511 is feature complete. Integrated into zxcc, and working with MBASIC.
+  July 7, integrate with RunCPM
+  July 11, multiple chip support
+  July 14, SMUL SMUU DMUL DMUU correction to match chip results. Some testing added for this. (thanks Wayne Hortensius!) More testing for DMUL DMUU needed.
 
 This is the first project in which I am exposing my development process, and using github for version control. The reason for this is
 that I lost my Thinkpad T440 on June 11, 2021, to a SSD failure. I then restored my work to my backup laptop, and continued. I decided
