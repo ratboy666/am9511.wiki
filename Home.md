@@ -1,10 +1,12 @@
 Welcome to the am9511 wiki!
 
+Bugs - SMUL SMUU DMUL DMUU are being fixed to match chip results (July 13).
+
 This is the first project in which I am exposing my development process, and using github for version control. The reason for this is
 that I lost my Thinkpad T440 on June 11, 2021, to a SSD failure. I then restored my work to my backup laptop, and continued. I decided
 to use github as a "backup of the backup" -- better, as a part of the development process.
 
-am9511 will be an emulator for the AMD AM9511 chip, suitable for inclusion into system emulators like z80pack, RunCPM and zxcc.
+am9511 is be an emulator for the AMD AM9511 chip, suitable for inclusion into system emulators like z80pack, RunCPM and zxcc.
 Eventually, I want the emulator on my Altair-Duino.
 
 The target is full functionality, with accurate integer behavior, and acceptable float behavior. Acceptable means that the float
