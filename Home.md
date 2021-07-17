@@ -10,6 +10,8 @@ Welcome to the am9511 wiki!
 
   July 14, SMUL SMUU DMUL DMUU correction to match chip results. Some testing added for this. (thanks Wayne Hortensius!) More testing for DMUL DMUU needed. Add same tests as for SMUL/SMUU
 
+  July 17, fix FLTS - had problem with planeta.com that is been added as a test case.
+
 This is the first project in which I am exposing my development process, and using github for version control. The reason for this is
 that I lost my Thinkpad T440 on June 11, 2021, to a SSD failure. I then restored my work to my backup laptop, and continued. I decided
 to use github as a "backup of the backup" -- better, as a part of the development process.
