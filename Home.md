@@ -2,7 +2,7 @@ Welcome to the am9511 wiki!
 
   June 26, 2021, all functions are tested with the exception of MUUD (multiply double upper).
 
-  June 27, am9511 is feature complete. June 27, 2021 am9511 is feature complete. Integrated into zxcc, and working with MBASIC.
+  June 27, am9511 is feature complete. Integrated into zxcc, and working with MBASIC.
 
   July 7, integrate with RunCPM
 
@@ -10,7 +10,9 @@ Welcome to the am9511 wiki!
 
   July 14, SMUL SMUU DMUL DMUU correction to match chip results. Some testing added for this. (thanks Wayne Hortensius!) More testing for DMUL DMUU needed. Add same tests as for SMUL/SMUU
 
-  July 17, fix FLTS - had problem with planeta.com that is been added as a test case.
+  July 17, fix FLTS - had problem with planeta.com that is been added as a test case. (thanks Phillip Stevens)
+
+  August 11 - added to z80pack (Thanks TheHighNibble, Udo Monk), rc2014 (Thanks EtchedPixels) emulators, along with APU.REL. Benchmark tests and paper added (to APU).
 
 This is the first project in which I am exposing my development process, and using github for version control. The reason for this is
 that I lost my Thinkpad T440 on June 11, 2021, to a SSD failure. I then restored my work to my backup laptop, and continued. I decided
@@ -37,7 +39,7 @@ Microsoft FORTRAN-80, MBASIC, HI-TECH C, and Borland TURBO Modula2 and Pascal. T
 for FORTRAN-80 that do this, but they appear "lost to history". floatcnv.c supports Microsoft 32 bit floating format, and the
 FORTRAN-80 manual has all functions described. Walter Cirsovius had dis-assembled Microsoft MBASIC 5.21, and Turbo Pascal 3. We
 can use his work to patch these software packages. Note that Borland 6 byte float format is not supported by floatcnv (yet),
-and that will need to be added.
+and that will need to be added. Mark Williams XYBASIC has been compiled for AM9511 and run against the emulator.
 
 Also, PASCAL MT+ supports the AM9511.
 
